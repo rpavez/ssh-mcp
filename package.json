@@ -1,0 +1,23 @@
+{
+  "name": "mcp-remote",
+  "version": "1.0.0",
+  "main": "gcp.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "body-parser": "^2.2.0",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "express-rate-limit": "^8.2.1",
+    "googleapis": "^164.1.0",
+    "helmet": "^8.1.0",
+    "ssh-config": "^5.0.3",
+    "ssh2": "^1.17.0"
+  }
+}
